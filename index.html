@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="A Day" />
+<meta name="theme-color" content="#eaf2f8" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAABmJLR0QA/wD/AP+gvaeTAAAD/0lEQVRIia2WX0xbVRzHv+f+KaW0BMa0jg3EhMmahT+TLTqCAS0apTLh0URmSB94M8YEHnz0Cd98ID404QEncYmaqImwEAIhNNyYYTYChWB5WLuluchASilt773nHB/adLW9dHThl/tyf/me3+f8zvn9zjmEc46SjQPklFKh9OjgNHp68QsB9N0CHzs7AEuCxQFwFs/w6CFY8swATAtDKAfAU48ygGQQgu3MAFx7TIRycINrEQDs6E9iuVREXxqAUkoNHYKDHs6RsgawJEtuEdkJTrlRuDEAQJ5bpoyxubm5QCAgSZIoisbeXQa7QWqa22+9034kn+sjYpVx8LtUPQAQ8BTXd4jl0rOp86IWCAQGBweXlpaynvjDhvS3/NPrX3/Vv7H+lxb5hhkxzjk9DtCj+3kRimWwuLi4vb3t8XhUVW1ra0s7j1dfywo4xw/3apuuf9HtvqU//V60XRMqrp92iTY2NhRF8Xq9ef5cQNruzNS+7b7tavuYyK8AnOu7RD6fXSLzTWaMjY2N9fb2npRcrn36QeSXX+8xqht7d2nMT6RzuWHNM5idnbXZbHa7PbsyRTIAsBosi5V//v6HQ+kWAQBOwVMQbOYZrK+vd3Z2ZqOHQiHDMIok0Xo5tba6Qo8U4+kdevAHi9/n+pN095kDZFnO/Q0Gg16v1+/3F2EIdIfITqnmE7HKI1TcIJZXM/5CqaZpqqqGw+Gsp6enZ3x8XFGUoaEh5aFoChBxRClYcotrjzk9fAYulBJictY7HI6RkRFKaYqaZ8BhXo0mAFmWnU5nfX19nl9RlJaWlu52cwKDQxQhWJuIpY6IlcUAAAq3lFLq8/mGh4fN5w9AusD1HWPvx8wma6GM21Tc3Nzs9/tzy3Rqasrj8TgcjmMz/YMt69WWdtF+839lyo5PLFO32+3z+ZxOZ/o3Go0uLCwMDAyYihnDwqrL7f7I+Pc3GlsCNwCAiOkyPfGo2NzcXF5eTh8V8Xh8f3+/rq4OZo02OX2x+73PrrT2lXBUAHC5XI2NjRMTE6qqBoPBdPTCuU9OX7z61peu9iEanWXxFYAQ+eXcsMUunK6uro6OjtHR0VgslvaEQqGwminiB1vWb3++9m7/dzevbHOWlM7fhmBj8ZW8IKe6cObn59fW1iRJikQi9HCx9kK1gZrWG/3db0Sl6j4iVtPojFjleZELJ880TUvsTjN93ziYoYm/OU3ou5Occ84Mpv9jOqS0O1mWZdliAYuJlT089QiCVbA2cX0HRCTSS6ZDSn5VEEsdZwkQiVhqAQj2N7n2pIi+ZIBgqQdLACBlDRmk9TKYaf8BJ3VyUYIVQgUAIlRkAGLlmT4dASIXLveJcZ5fpmZWwvP9P6N/T3cLuzx4AAAAAElFTkSuQmCC" />
+<title>A Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eaf2f8;
+    --paper-soft: #dde8f1;
+    --paper-line: #c2d4e3;
+    --ink: #1c2a3a;
+    --ink-soft: #44617e;
+    --ink-faint: #8aa3bc;
+    --accent: #3a7bb8;
+    --accent-soft: #6ba3d6;
+    --shadow: 0 2px 12px rgba(28,42,58,0.08);
+    --shadow-lg: 0 8px 40px rgba(28,42,58,0.15);
+    --radius: 4px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter Tight', -apple-system, sans-serif;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    -webkit-font-smoothing: antialiased;
+    height: 100%;
+  }
+  body {
+    background-image:
+      radial-gradient(at 0% 0%, rgba(58,123,184,0.06) 0%, transparent 40%),
+      radial-gradient(at 100% 100%, rgba(107,163,214,0.07) 0%, transparent 40%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: var(--safe-top);
+    padding-bottom: var(--safe-bottom);
+  }
+
+  /* —— Paper grain texture overlay —— */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/><feColorMatrix values='0 0 0 0 0.11 0 0 0 0 0.16 0 0 0 0 0.22 0 0 0 0.4 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/></svg>");
+    opacity: 0.4;
+    mix-blend-mode: multiply;
+    z-index: 1;
+  }
+
+  .app { position: relative; z-index: 2; min-height: 100vh; min-height: 100dvh; }
+
+  /* ========================  CALENDAR VIEW  ======================== */
+  .view { display: none; }
+  .view.active { display: block; animation: fadeIn 0.35s ease; }
+  @keyframes fadeIn { from { opacity:0; transform: translateY(8px);} to {opacity:1; transform: translateY(0);} }
+
+  .cal-header {
+    padding: 22px 24px 6px;
+  }
+  .cal-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .month-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 24px 8px;
+  }
+  .month-label {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .month-btn {
+    background: transparent;
+    border: 1px solid var(--paper-line);
+    color: var(--ink);
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Fraunces', serif;
+  }
+  .month-btn:active { transform: scale(0.92); background: var(--paper-soft); }
+
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    padding: 8px 18px 24px;
+  }
+  .weekday {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    text-align: center;
+    padding: 8px 0;
+  }
+  .day-cell {
+    aspect-ratio: 1;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--ink);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    border-radius: 50%;
+    transition: background 0.18s;
+  }
+  .day-cell.empty { visibility: hidden; }
+  .day-cell.other-month { color: var(--ink-faint); opacity: 0.4; }
+  .day-cell:active { background: var(--paper-soft); }
+  .day-cell.today {
+    font-weight: 600;
+  }
+  .day-cell.today::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+  }
+  /* Mood circle: solid full-size disc, same size as the date cell */
+  .mood-dot {
+    position: absolute;
+    inset: 4px;
+    border-radius: 50%;
+    z-index: 0;
+  }
+  .day-num {
+    position: relative;
+    z-index: 1;
+  }
+  /* Number sits on top of the coloured disc — white with a soft shadow stays
+     readable across the full red→amber→green range */
+  .day-cell.has-mood .day-num {
+    color: #fff;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+  }
+  /* Today ring on a mood-filled day uses white to stay visible */
+  .day-cell.has-mood.today::after {
+    border-color: #fff;
+    border-width: 2px;
+  }
+  /* Today ring stays on top of the mood disc */
+  .day-cell.today::after { z-index: 2; }
+  /* task-marker intentionally hidden — mood colour is enough signal */
+  .task-marker { display: none; }
+
+  /* ========================  TOP TABS (Calendar / Hours)  ======================== */
+  .top-tabs {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    margin: 4px 24px 14px;
+    background: var(--paper-soft);
+    border: 1px solid var(--paper-line);
+    border-radius: 100px;
+  }
+  .top-tab {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 9px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    cursor: pointer;
+    border-radius: 100px;
+    transition: all 0.18s;
+  }
+  .top-tab.active {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .top-tab:active { transform: scale(0.97); }
+
+  /* ========================  HOURS VIEW  ======================== */
+  .hrs-summary {
+    padding: 4px 24px 6px;
+  }
+  .hrs-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .hrs-label::before {
+    content: '';
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .hrs-metric {
+    font-family: 'Fraunces', serif;
+    font-size: 38px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    display: flex; align-items: baseline; gap: 4px;
+  }
+  .hrs-metric .hrs-unit {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--ink-soft);
+    font-style: italic;
+    margin-right: 8px;
+    font-family: 'Fraunces', serif;
+  }
+  .hrs-range {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+    font-weight: 300;
+  }
+
+  .hrs-range-tabs {
+    display: inline-flex;
+    gap: 2px;
+    padding: 3px;
+    margin: 14px 24px 4px;
+    background: var(--paper-soft);
+    border: 1px solid var(--paper-line);
+    border-radius: 100px;
+  }
+  .hrs-range-tab {
+    background: transparent;
+    border: none;
+    padding: 7px 18px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--ink-soft);
+    cursor: pointer;
+    border-radius: 100px;
+    transition: all 0.18s;
+  }
+  .hrs-range-tab.active {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .hrs-range-tab:active { transform: scale(0.95); }
+
+  .hrs-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 24px 12px;
+  }
+  .hrs-window-label {
+    font-family: 'Fraunces', serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .hrs-chart-wrap {
+    position: relative;
+    margin: 0 24px;
+    padding-right: 44px;  /* space for the y-axis labels */
+    height: 260px;
+  }
+  .hrs-chart {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .hrs-bar {
+    fill: var(--accent);
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+  .hrs-bar:hover { opacity: 1; }
+  .hrs-grid-line {
+    stroke: var(--paper-line);
+    stroke-width: 1;
+    stroke-dasharray: 2 3;
+  }
+  .hrs-axis {
+    position: absolute;
+    top: 0; right: 0;
+    height: 100%;
+    width: 44px;
+    pointer-events: none;
+  }
+  .hrs-axis-label {
+    position: absolute;
+    right: 4px;
+    transform: translateY(-50%);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--ink-faint);
+    letter-spacing: 0.04em;
+  }
+  .hrs-x-labels {
+    display: grid;
+    margin: 4px 68px 0 24px;  /* match chart's left padding and right axis */
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .hrs-x-labels span {
+    overflow: hidden; text-overflow: ellipsis;
+  }
+  .hrs-empty {
+    margin: 30px 24px;
+    text-align: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-faint);
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  /* ========================  DAY VIEW  ======================== */
+  .day-header {
+    padding: 22px 24px 14px;
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: 12px;
+  }
+  .back-btn {
+    background: transparent;
+    border: none;
+    color: var(--ink);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 8px 0;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .back-btn:active { opacity: 0.6; }
+
+  .day-title-wrap {
+    padding: 0 24px 8px;
+  }
+  .day-weekday {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .day-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 50, 'WONK' 1;
+    font-size: 52px;
+    line-height: 0.95;
+    margin: 4px 0 2px;
+    letter-spacing: -0.025em;
+  }
+  .day-title em {
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+    color: var(--accent);
+  }
+  .day-meta {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--ink-soft);
+    font-weight: 300;
+  }
+
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    padding: 6px 24px 18px;
+  }
+  .tool-btn {
+    background: var(--paper-soft);
+    border: 1px solid var(--paper-line);
+    color: var(--ink);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 100px;
+    cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: all 0.15s;
+  }
+  .tool-btn:active { transform: scale(0.95); }
+  .tool-btn.copied {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    padding: 14px 24px 6px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1; height: 1px;
+    background: var(--paper-line);
+  }
+
+  /* —— Task list —— */
+  .task-list {
+    padding: 4px 24px 100px;
+    min-height: 60px;
+  }
+  .task-empty {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--ink-faint);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 15px;
+    font-weight: 300;
+  }
+  .task {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--paper-line);
+    position: relative;
+    transition: opacity 0.3s;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .task:last-child { border-bottom: none; }
+  .task.deactivated {
+    opacity: 0.45;
+  }
+  .task.deactivated .task-text {
+    text-decoration: line-through;
+    text-decoration-color: var(--ink-faint);
+    font-style: italic;
+  }
+  .task.done .task-text {
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+    color: var(--ink-faint);
+  }
+  .task-check {
+    width: 22px; height: 22px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+    margin-top: 2px;
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    background: transparent;
+    transition: all 0.18s;
+    position: relative;
+  }
+  .task.done .task-check {
+    background: var(--ink);
+  }
+  .task.done .task-check::after {
+    content: '';
+    width: 10px; height: 6px;
+    border-left: 2px solid var(--paper);
+    border-bottom: 2px solid var(--paper);
+    transform: rotate(-45deg) translate(1px, -1px);
+  }
+  .task.deactivated .task-check {
+    border-style: dashed;
+    border-color: var(--ink-faint);
+  }
+  .task.deactivated .task-check::after {
+    content: '×';
+    color: var(--ink-faint);
+    font-size: 16px;
+    line-height: 1;
+  }
+  .task-text {
+    flex: 1;
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--ink);
+    word-break: break-word;
+    padding-top: 1px;
+  }
+  .task-text[contenteditable="true"] {
+    outline: none;
+    background: var(--paper-soft);
+    padding: 2px 6px;
+    margin: -2px -6px;
+    border-radius: 3px;
+  }
+  .carry-badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(184,65,44,0.08);
+    padding: 1px 5px;
+    border-radius: 2px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+
+  /* —— FAB + button (bottom-right for thumb reach) —— */
+  .fab {
+    position: fixed;
+    bottom: calc(24px + var(--safe-bottom));
+    right: 22px;
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    box-shadow: var(--shadow-lg);
+    font-size: 28px;
+    font-weight: 300;
+    cursor: pointer;
+    z-index: 50;
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.2s, background 0.2s;
+    font-family: 'Fraunces', serif;
+    line-height: 1;
+  }
+  .fab:active { transform: scale(0.92); }
+
+  /* —— Input modal —— */
+  .input-modal {
+    position: fixed; inset: 0;
+    background: rgba(26,24,20,0.45);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 100;
+    display: none;
+    align-items: flex-end;
+    animation: fadeIn 0.2s ease;
+  }
+  .input-modal.active { display: flex; }
+  .input-sheet {
+    background: var(--paper);
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    padding: 20px 22px calc(24px + var(--safe-bottom));
+    box-shadow: var(--shadow-lg);
+    animation: slideUp 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes slideUp { from { transform: translateY(100%);} to { transform: translateY(0);} }
+  .input-handle {
+    width: 36px; height: 4px;
+    background: var(--paper-line);
+    border-radius: 2px;
+    margin: 0 auto 14px;
+  }
+  .input-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 10px;
+  }
+  .input-field {
+    width: 100%;
+    border: none;
+    border-bottom: 1.5px solid var(--ink);
+    background: transparent;
+    padding: 8px 0 12px;
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--ink);
+    outline: none;
+    margin-bottom: 16px;
+  }
+  .input-field::placeholder {
+    color: var(--ink-faint);
+    font-style: italic;
+    font-weight: 300;
+  }
+  .input-actions {
+    display: flex; gap: 10px; justify-content: flex-end;
+  }
+  .btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 12px 20px;
+    border-radius: 100px;
+    cursor: pointer;
+    border: 1px solid var(--ink);
+    transition: all 0.15s;
+  }
+  .btn-cancel { background: transparent; color: var(--ink); }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .btn:active { transform: scale(0.96); }
+
+  /* —— Reflection block —— */
+  .reflection {
+    margin: 20px 24px 110px;
+    background: var(--paper-soft);
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 360px) {
+    .reflection { grid-template-columns: 90px 1fr; gap: 12px; padding: 14px; }
+  }
+
+  .mood-area {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 8px;
+  }
+  .mood-face-wrap {
+    position: relative;
+    width: 84px; height: 84px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mood-face {
+    width: 84px; height: 84px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    transition: transform 0.1s;
+    /* Ensure the SVG is the pointer target, not inner shapes */
+    pointer-events: all;
+  }
+  .mood-face * { pointer-events: none; }
+  .mood-face:active { transform: scale(0.95); }
+  .mood-progress-ring {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    transform: rotate(-90deg);
+  }
+  .mood-progress-ring circle {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 264;
+    stroke-dashoffset: 264;
+    transition: stroke-dashoffset 0.08s linear;
+  }
+  .mood-score {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--ink-soft);
+    letter-spacing: 0.06em;
+  }
+  .mood-score strong {
+    font-family: 'Fraunces', serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .mood-hint {
+    font-family: 'Fraunces', serif;
+    font-size: 10px;
+    font-style: italic;
+    color: var(--ink-faint);
+    text-align: center;
+    line-height: 1.3;
+    font-weight: 300;
+  }
+  .mood-reset {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 2px 6px;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .reflection-text-wrap {
+    display: flex; flex-direction: column;
+    min-height: 100px;
+  }
+  .reflection-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 6px;
+  }
+  .reflection-text {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.5;
+    width: 100%;
+    min-height: 80px;
+    padding: 0;
+  }
+  .reflection-text::placeholder {
+    color: var(--ink-faint);
+    font-style: italic;
+    font-weight: 300;
+  }
+
+  /* —— Long-press hint toast —— */
+  .toast {
+    position: fixed;
+    top: calc(20px + var(--safe-top));
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px);
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 10px 18px;
+    border-radius: 100px;
+    z-index: 200;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: var(--shadow-lg);
+    text-transform: uppercase;
+    pointer-events: none;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* —— Footer credit —— */
+  .footer {
+    text-align: center;
+    padding: 20px 24px;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 11px;
+    color: var(--ink-faint);
+    font-weight: 300;
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ========================  HOME (CALENDAR or HOURS)  ======================== -->
+  <section id="calendarView" class="view active">
+    <header class="cal-header">
+      <div class="cal-eyebrow">A Day · PhD Journal</div>
+    </header>
+
+    <!-- Top tabs: Calendar / Hours -->
+    <div class="top-tabs">
+      <button class="top-tab active" data-tab="cal" id="tabCal">Calendar</button>
+      <button class="top-tab" data-tab="hrs" id="tabHrs">Hours</button>
+    </div>
+
+    <!-- ── CALENDAR PANEL ── -->
+    <div class="panel" id="panelCal">
+      <div class="month-nav">
+        <button class="month-btn" id="prevMonth" aria-label="Previous month">‹</button>
+        <div class="month-label" id="monthLabel">—</div>
+        <button class="month-btn" id="nextMonth" aria-label="Next month">›</button>
+      </div>
+
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+
+    <!-- ── HOURS PANEL ── -->
+    <div class="panel" id="panelHrs" style="display:none;">
+      <div class="hrs-summary">
+        <div class="hrs-label">Avg work day</div>
+        <div class="hrs-metric"><span id="hrsAvgHr">—</span><span class="hrs-unit">hr</span> <span id="hrsAvgMin">—</span><span class="hrs-unit">min</span></div>
+        <div class="hrs-range" id="hrsRange">—</div>
+      </div>
+
+      <div class="hrs-range-tabs">
+        <button class="hrs-range-tab active" data-range="W" id="hrsTabW">W</button>
+        <button class="hrs-range-tab" data-range="M" id="hrsTabM">M</button>
+      </div>
+
+      <div class="hrs-nav">
+        <button class="month-btn" id="hrsPrev" aria-label="Previous">‹</button>
+        <div class="hrs-window-label" id="hrsWindowLabel">—</div>
+        <button class="month-btn" id="hrsNext" aria-label="Next">›</button>
+      </div>
+
+      <div class="hrs-chart-wrap">
+        <svg class="hrs-chart" id="hrsChart" viewBox="0 0 360 280" preserveAspectRatio="none"></svg>
+        <div class="hrs-axis" id="hrsAxis"></div>
+      </div>
+      <div class="hrs-x-labels" id="hrsXLabels"></div>
+      <div class="hrs-empty" id="hrsEmpty" style="display:none;">
+        No logged work in this window yet. Add a task and set a mood to log a day.
+      </div>
+    </div>
+
+    <div class="footer">— pen down, day done —</div>
+  </section>
+
+  <!-- ========================  DAY VIEW  ======================== -->
+  <section id="dayView" class="view">
+    <header class="day-header">
+      <button class="back-btn" id="backBtn">← Calendar</button>
+    </header>
+
+    <div class="day-title-wrap">
+      <div class="day-weekday" id="dayWeekday">—</div>
+      <h1 class="day-title" id="dayTitle">—</h1>
+      <div class="day-meta" id="dayMeta">—</div>
+    </div>
+
+    <div class="toolbar">
+      <button class="tool-btn" id="copyBtn">⎘ Copy for OneNote</button>
+    </div>
+
+    <div class="section-label">Tasks</div>
+    <div class="task-list" id="taskList"></div>
+
+    <div class="section-label">Reflection</div>
+    <div class="reflection">
+      <div class="mood-area">
+        <div class="mood-face-wrap">
+          <svg class="mood-progress-ring" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="42" id="moodRing" />
+          </svg>
+          <svg class="mood-face" id="moodFace" viewBox="0 0 100 100">
+            <!-- Drawn dynamically -->
+          </svg>
+        </div>
+        <div class="mood-score"><strong id="moodScoreVal">—</strong> / 100</div>
+        <div class="mood-hint" id="moodHint">Press &amp; hold the face</div>
+        <button class="mood-reset" id="moodReset" style="display:none;">Reset</button>
+      </div>
+      <div class="reflection-text-wrap">
+        <div class="reflection-label">Today's notes</div>
+        <textarea class="reflection-text" id="reflectionText"
+          placeholder="Did I finish them all? How do I feel about today's work? What's one thing to carry forward?"></textarea>
+      </div>
+    </div>
+
+    <button class="fab" id="fabBtn" aria-label="Add task">+</button>
+  </section>
+
+  <!-- ========================  INPUT MODAL  ======================== -->
+  <div class="input-modal" id="inputModal">
+    <div class="input-sheet">
+      <div class="input-handle"></div>
+      <div class="input-label">New task</div>
+      <input type="text" class="input-field" id="taskInput"
+        placeholder="What needs doing?" autocomplete="off" />
+      <div class="input-actions">
+        <button class="btn btn-cancel" id="inputCancel">Cancel</button>
+        <button class="btn btn-primary" id="inputSave">Add</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">—</div>
+
+</div>
+
+<script>
+/* ════════════════════════════════════════════════════════════════
+   A DAY — PhD daily planning & reflection
+   Storage: localStorage, keyed by ISO date string
+   ════════════════════════════════════════════════════════════════ */
+
+const STORE_KEY = 'aday.v1';
+const today = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+};
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const fromYMD = (s) => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+
+let store = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+let viewDate = new Date();  // calendar current month
+let activeDate = null;       // currently-opened day (YMD string)
+
+function save() { localStorage.setItem(STORE_KEY, JSON.stringify(store)); }
+
+/* ─────────── One-time migration ───────────
+   Earlier versions of the carry logic could leave stale carried-task copies
+   that didn't track the source. Strip ALL carried tasks from any non-today
+   day on first load; the new logic will rebuild them correctly on open. */
+(function migrate() {
+  const todayKey = (() => {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  })();
+  let dirty = false;
+  Object.keys(store).forEach(k => {
+    const day = store[k];
+    if (!day) return;
+    // Future days: drop any auto-carried tasks
+    if (k > todayKey && Array.isArray(day.tasks)) {
+      const filtered = day.tasks.filter(t => !t.carried);
+      if (filtered.length !== day.tasks.length) { day.tasks = filtered; dirty = true; }
+    }
+    // For today and past days: drop carried tasks that lack a sourceId
+    // (these came from the old, broken duplicate-style carry and can't be re-synced).
+    // The new carry-forward will rebuild them on next open.
+    if (Array.isArray(day.tasks)) {
+      const filtered = day.tasks.filter(t => !t.carried || t.sourceId);
+      if (filtered.length !== day.tasks.length) { day.tasks = filtered; dirty = true; }
+    }
+    // Old stamp fields — clean up
+    if (day._carriedDone !== undefined) { delete day._carriedDone; dirty = true; }
+    if (day._carriedFromKey !== undefined) { delete day._carriedFromKey; dirty = true; }
+  });
+  if (dirty) save();
+})();
+
+function getDay(key) {
+  if (!store[key]) {
+    store[key] = { tasks: [], mood: null, reflection: '' };
+  }
+  return store[key];
+}
+
+/* ─────────── Carry-over of unfinished tasks ─────────── */
+/* Rules:
+   1. Carry-over only ever happens INTO today or a past day. Never into the future.
+   2. The source is the most recent COMPLETED prior day (strictly before today)
+      that had tasks.
+   3. A task is carried only if it's not done AND not deactivated on the source.
+   4. Carried tasks are RE-SYNCED on every open of the target day. This means:
+        - If you cross off / deactivate a task on the source day later, its
+          carried copy disappears from the target.
+        - If you reactivate a task on the source, it reappears on the target.
+        - Tasks you added manually on the target are never touched.
+   5. To support re-sync we store the source task id in `sourceId` on the
+      carried copy. Tasks without `sourceId` are manual and preserved as-is. */
+function carryForwardTo(key) {
+  const day = getDay(key);
+  const todayKey = today();
+
+  // Rule 1: never carry into future days
+  if (key > todayKey) return;
+
+  // Find the most recent COMPLETED prior day (strictly before today AND strictly
+  // before key) with tasks
+  const target = fromYMD(key);
+  let sourceKey = null;
+  for (let i = 1; i <= 30; i++) {
+    const prev = new Date(target);
+    prev.setDate(prev.getDate() - i);
+    const pkey = ymd(prev);
+    if (pkey >= todayKey) continue;   // source must be fully past
+    if (store[pkey] && store[pkey].tasks && store[pkey].tasks.length) {
+      sourceKey = pkey;
+      break;
+    }
+  }
+
+  // Drop any previously-carried tasks (we will rebuild from current source state)
+  const manualTasks = day.tasks.filter(t => !t.carried);
+  let carried = [];
+
+  if (sourceKey) {
+    const sourceTasks = store[sourceKey].tasks || [];
+    // Only the still-unfinished, still-active ones from the source
+    const live = sourceTasks.filter(t => !t.done && !t.deactivated);
+
+    // Preserve done state if user already ticked the carried copy off on this day.
+    // Map old carried tasks by sourceId for quick lookup.
+    const oldCarriedBySource = {};
+    day.tasks.forEach(t => {
+      if (t.carried && t.sourceId) oldCarriedBySource[t.sourceId] = t;
+    });
+
+    // Skip tasks whose text already exists as a manual task on this day (avoid dupes)
+    const manualTexts = new Set(manualTasks.map(t => t.text.trim().toLowerCase()));
+
+    carried = live
+      .filter(t => !manualTexts.has(t.text.trim().toLowerCase()))
+      .map(t => {
+        const old = oldCarriedBySource[t.id];
+        return {
+          id: old ? old.id : cryptoId(),
+          text: t.text,
+          done: old ? old.done : false,
+          deactivated: old ? old.deactivated : false,
+          carried: true,
+          sourceId: t.id,
+          sourceKey: sourceKey,
+          created: old ? old.created : Date.now()
+        };
+      });
+  }
+
+  // Rebuild the day's tasks: manual first, then carried (preserves user ordering of their adds)
+  day.tasks = [...manualTasks, ...carried];
+  save();
+}
+
+function cryptoId() {
+  return 't_' + Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+}
+
+/* ════════════════════════════════════════════════════════════════
+                       CALENDAR VIEW
+   ════════════════════════════════════════════════════════════════ */
+const MONTHS = ['January','February','March','April','May','June',
+                'July','August','September','October','November','December'];
+const WEEKDAYS_SHORT = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+
+function moodToColor(score) {
+  // 0 → red(#c0392b), 50 → amber(#e6b020), 100 → green(#3a8a4a)
+  // Smooth HSL interpolation
+  const hue = (score / 100) * 120;  // 0=red, 120=green
+  const sat = 55;
+  const light = 45;
+  return `hsl(${hue}, ${sat}%, ${light}%)`;
+}
+
+function renderCalendar() {
+  const y = viewDate.getFullYear();
+  const m = viewDate.getMonth();
+  document.getElementById('monthLabel').textContent = `${MONTHS[m]} ${y}`;
+
+  const grid = document.getElementById('calGrid');
+  grid.innerHTML = '';
+
+  WEEKDAYS_SHORT.forEach(w => {
+    const el = document.createElement('div');
+    el.className = 'weekday';
+    el.textContent = w;
+    grid.appendChild(el);
+  });
+
+  const firstDay = new Date(y, m, 1);
+  let startWeekday = firstDay.getDay();  // 0=Sun
+  // Convert so Monday is column 0
+  startWeekday = (startWeekday + 6) % 7;
+
+  const daysInMonth = new Date(y, m+1, 0).getDate();
+  const todayKey = today();
+
+  // Leading empties
+  for (let i = 0; i < startWeekday; i++) {
+    const el = document.createElement('div');
+    el.className = 'day-cell empty';
+    grid.appendChild(el);
+  }
+
+  for (let d = 1; d <= daysInMonth; d++) {
+    const key = ymd(new Date(y, m, d));
+    const data = store[key];
+    const btn = document.createElement('button');
+    btn.className = 'day-cell';
+    if (key === todayKey) btn.classList.add('today');
+
+    // Mood disc goes FIRST (z-index 0) so the number renders on top of it
+    if (data && data.mood !== null && data.mood !== undefined) {
+      btn.classList.add('has-mood');
+      const disc = document.createElement('span');
+      disc.className = 'mood-dot';
+      disc.style.background = moodToColor(data.mood);
+      btn.appendChild(disc);
+    }
+
+    // Date number wrapped so it sits above the disc
+    const num = document.createElement('span');
+    num.className = 'day-num';
+    num.textContent = d;
+    btn.appendChild(num);
+
+    if (data && data.tasks && data.tasks.length) {
+      const mark = document.createElement('span');
+      mark.className = 'task-marker';
+      btn.appendChild(mark);
+    }
+
+    btn.addEventListener('click', () => openDay(key));
+    grid.appendChild(btn);
+  }
+}
+
+document.getElementById('prevMonth').addEventListener('click', () => {
+  viewDate.setMonth(viewDate.getMonth() - 1);
+  renderCalendar();
+});
+document.getElementById('nextMonth').addEventListener('click', () => {
+  viewDate.setMonth(viewDate.getMonth() + 1);
+  renderCalendar();
+});
+
+/* ════════════════════════════════════════════════════════════════
+                       DAY VIEW
+   ════════════════════════════════════════════════════════════════ */
+function openDay(key) {
+  activeDate = key;
+  carryForwardTo(key);
+
+  const d = fromYMD(key);
+  const wd = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()];
+  document.getElementById('dayWeekday').textContent = wd;
+
+  // Title: "12 January" with italic month
+  const dayNum = d.getDate();
+  const monthName = MONTHS[d.getMonth()];
+  document.getElementById('dayTitle').innerHTML = `${dayNum} <em>${monthName}</em>`;
+  document.getElementById('dayMeta').textContent = d.getFullYear() + (key === today() ? '  ·  today' : '');
+
+  renderTasks();
+  renderReflection();
+
+  document.getElementById('calendarView').classList.remove('active');
+  document.getElementById('dayView').classList.add('active');
+  window.scrollTo(0,0);
+}
+
+document.getElementById('backBtn').addEventListener('click', () => {
+  document.getElementById('dayView').classList.remove('active');
+  document.getElementById('calendarView').classList.add('active');
+  // Refresh whichever panel the user was on. (Both renders are cheap.)
+  renderCalendar();
+  // Only re-render hours if its panel is currently visible
+  if (document.getElementById('panelHrs').style.display !== 'none') renderHours();
+});
+
+/* ─────────── Tasks ─────────── */
+function renderTasks() {
+  const day = getDay(activeDate);
+  const list = document.getElementById('taskList');
+  list.innerHTML = '';
+
+  if (day.tasks.length === 0) {
+    list.innerHTML = '<div class="task-empty">No tasks yet. Tap + to begin.</div>';
+    return;
+  }
+
+  day.tasks.forEach(t => {
+    const el = document.createElement('div');
+    el.className = 'task';
+    if (t.done) el.classList.add('done');
+    if (t.deactivated) el.classList.add('deactivated');
+
+    const check = document.createElement('button');
+    check.className = 'task-check';
+    check.setAttribute('aria-label', 'Toggle task');
+
+    const text = document.createElement('div');
+    text.className = 'task-text';
+    text.textContent = t.text;
+
+    if (t.carried) {
+      const badge = document.createElement('span');
+      badge.className = 'carry-badge';
+      badge.textContent = 'carried';
+      text.appendChild(badge);
+    }
+
+    el.appendChild(check);
+    el.appendChild(text);
+    list.appendChild(el);
+
+    // Tap: toggle done. Long-press: deactivate.
+    attachTaskGestures(check, el, t);
+
+    // Double-tap text to edit
+    text.addEventListener('dblclick', () => {
+      if (t.done || t.deactivated) return;
+      text.setAttribute('contenteditable', 'true');
+      // Strip the badge for clean editing
+      text.textContent = t.text;
+      text.focus();
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+
+      const finish = () => {
+        text.removeAttribute('contenteditable');
+        const newVal = text.textContent.trim();
+        if (newVal) { t.text = newVal; save(); }
+        renderTasks();
+      };
+      text.addEventListener('blur', finish, { once: true });
+      text.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') { e.preventDefault(); text.blur(); }
+      });
+    });
+  });
+}
+
+function attachTaskGestures(checkEl, rowEl, taskObj) {
+  let pressTimer = null;
+  let longPressed = false;
+  const LONG_MS = 550;
+
+  const start = (e) => {
+    longPressed = false;
+    pressTimer = setTimeout(() => {
+      longPressed = true;
+      // Deactivate (or reactivate if already deactivated)
+      taskObj.deactivated = !taskObj.deactivated;
+      if (taskObj.deactivated) taskObj.done = false;
+      save();
+      renderTasks();
+      // haptic feedback if available
+      if (navigator.vibrate) navigator.vibrate(15);
+      showToast(taskObj.deactivated ? 'Marked: not doing' : 'Reactivated');
+    }, LONG_MS);
+  };
+  const cancel = () => { if (pressTimer) clearTimeout(pressTimer); pressTimer = null; };
+  const end = (e) => {
+    if (pressTimer) clearTimeout(pressTimer);
+    if (longPressed) return;
+    // short tap: toggle done (only if not deactivated)
+    if (taskObj.deactivated) return;
+    taskObj.done = !taskObj.done;
+    save();
+    renderTasks();
+    if (navigator.vibrate) navigator.vibrate(8);
+  };
+
+  checkEl.addEventListener('touchstart', start, { passive: true });
+  checkEl.addEventListener('touchend', end);
+  checkEl.addEventListener('touchcancel', cancel);
+  checkEl.addEventListener('touchmove', cancel);
+  checkEl.addEventListener('mousedown', start);
+  checkEl.addEventListener('mouseup', end);
+  checkEl.addEventListener('mouseleave', cancel);
+}
+
+/* ─────────── + FAB & input modal ─────────── */
+const inputModal = document.getElementById('inputModal');
+const taskInput = document.getElementById('taskInput');
+
+function openInput() {
+  inputModal.classList.add('active');
+  setTimeout(() => taskInput.focus(), 50);
+}
+function closeInput() {
+  inputModal.classList.remove('active');
+  taskInput.value = '';
+}
+function saveInput() {
+  const v = taskInput.value.trim();
+  if (!v) { closeInput(); return; }
+  const day = getDay(activeDate);
+
+  // First manually-added task for this day → stamp work start time.
+  // (Carried-over tasks don't count; only the moment the user actively starts planning does.)
+  const manuallyAddedCount = day.tasks.filter(t => !t.carried).length;
+  if (manuallyAddedCount === 0 && !day.workStart) {
+    day.workStart = Date.now();
+  }
+
+  day.tasks.push({
+    id: cryptoId(),
+    text: v,
+    done: false,
+    deactivated: false,
+    carried: false,
+    created: Date.now()
+  });
+  save();
+  renderTasks();
+  closeInput();
+}
+
+document.getElementById('fabBtn').addEventListener('click', openInput);
+document.getElementById('inputCancel').addEventListener('click', closeInput);
+document.getElementById('inputSave').addEventListener('click', saveInput);
+taskInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') saveInput();
+  if (e.key === 'Escape') closeInput();
+});
+inputModal.addEventListener('click', (e) => {
+  if (e.target === inputModal) closeInput();
+});
+
+/* ─────────── Copy for OneNote ─────────── */
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const day = getDay(activeDate);
+  const d = fromYMD(activeDate);
+  const wd = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()];
+  const header = `Daily Log — ${wd}, ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+
+  const active = day.tasks.filter(t => !t.deactivated);
+  const lines = [header, ''];
+  active.forEach(t => {
+    const box = t.done ? '☑' : '☐';
+    lines.push(`${box} ${t.text}`);
+    lines.push('    → ');   // empty result line for the user to fill in OneNote
+  });
+  if (active.length === 0) lines.push('(no tasks)');
+
+  const deact = day.tasks.filter(t => t.deactivated);
+  if (deact.length) {
+    lines.push('', 'Dropped:');
+    deact.forEach(t => lines.push(`  · ${t.text}`));
+  }
+
+  const text = lines.join('\n');
+
+  try {
+    await navigator.clipboard.writeText(text);
+    const btn = document.getElementById('copyBtn');
+    btn.classList.add('copied');
+    btn.textContent = '✓ Copied';
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.textContent = '⎘ Copy for OneNote';
+    }, 1800);
+  } catch (err) {
+    // Fallback for older Safari
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast('Copied');
+  }
+});
+
+/* ════════════════════════════════════════════════════════════════
+                       REFLECTION & MOOD
+   ════════════════════════════════════════════════════════════════ */
+
+/* SVG face: drawn from current score (0–100). 
+   Eyes are constant; mouth curve interpolates from sad arc (down) to happy arc (up). */
+function drawFace(score, isActive) {
+  const face = document.getElementById('moodFace');
+  let fill, stroke;
+  if (score === null) {
+    fill = '#bcb5a3';     // grey when untouched
+    stroke = '#7a7466';
+  } else {
+    fill = moodToColor(score);
+    // Slightly darker stroke
+    const hue = (score / 100) * 120;
+    stroke = `hsl(${hue}, 60%, 28%)`;
+  }
+
+  // Mouth: interpolate control point Y
+  // sad (score=0):    M 30 65 Q 50 50, 70 65   (curve up = frown)
+  // neutral (50):     M 30 62 Q 50 62, 70 62   (flat)
+  // happy (100):      M 30 58 Q 50 78, 70 58   (curve down = smile)
+  const s = (score === null) ? 50 : score;
+  // Endpoint Y
+  const endY = 65 - (s / 100) * 7;        // 65 → 58
+  // Control Y
+  const ctrlY = 50 + (s / 100) * 28;      // 50 → 78
+  const mouthD = `M 30 ${endY} Q 50 ${ctrlY}, 70 ${endY}`;
+
+  // Eye openness: a little narrower when very sad, normal otherwise
+  const eyeRy = (score === null) ? 3.2 : Math.max(2.4, 3.2 + (s/100)*0.8);
+
+  face.innerHTML = `
+    <circle cx="50" cy="50" r="46" fill="${fill}" stroke="${stroke}" stroke-width="2.5"/>
+    <ellipse cx="36" cy="42" rx="2.8" ry="${eyeRy}" fill="${stroke}"/>
+    <ellipse cx="64" cy="42" rx="2.8" ry="${eyeRy}" fill="${stroke}"/>
+    <path d="${mouthD}" stroke="${stroke}" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  `;
+
+  // Update score display
+  document.getElementById('moodScoreVal').textContent = (score === null) ? '—' : Math.round(score);
+
+  // Progress ring (only show during active press)
+  const ring = document.getElementById('moodRing');
+  if (isActive && score !== null) {
+    const offset = 264 - (score / 100) * 264;
+    ring.style.strokeDashoffset = offset;
+    ring.style.stroke = moodToColor(score);
+  } else {
+    ring.style.strokeDashoffset = 264;
+  }
+}
+
+function renderReflection() {
+  const day = getDay(activeDate);
+  drawFace(day.mood, false);
+  document.getElementById('reflectionText').value = day.reflection || '';
+  document.getElementById('moodReset').style.display = (day.mood !== null && day.mood !== undefined) ? 'inline' : 'none';
+  document.getElementById('moodHint').textContent = (day.mood !== null && day.mood !== undefined) 
+    ? 'Hold again to update' 
+    : 'Press & hold the face';
+}
+
+/* Press-and-hold mood input — uses Pointer Events so touch and mouse
+   share one code path (iOS Safari fires BOTH touchstart and a synthetic
+   mousedown otherwise, which was re-triggering the hold and never ending it).
+   - 0s held  = 0 score (red, sad)
+   - 5s held  = 100 score (green, happy)
+   - Score is committed on release. */
+const HOLD_MAX_MS = 5000;
+let holdStart = null;
+let holdRAF = null;
+let holdPointerId = null;
+let currentHoldScore = 0;
+
+function startHold(e) {
+  if (!activeDate) return;
+  if (holdStart !== null) return;          // already holding — ignore re-entry
+  if (e.cancelable) e.preventDefault();
+
+  holdPointerId = e.pointerId ?? 'mouse';
+  // Capture on the moodFace SVG (not e.target which may be an inner shape)
+  // so we keep receiving events even if the finger drifts.
+  try {
+    if (e.pointerId !== undefined) moodFace.setPointerCapture(e.pointerId);
+  } catch(_) {}
+
+  holdStart = performance.now();
+  currentHoldScore = 0;
+
+  const tick = () => {
+    if (holdStart === null) return;
+    const dt = performance.now() - holdStart;
+    currentHoldScore = Math.min(100, (dt / HOLD_MAX_MS) * 100);
+    drawFace(currentHoldScore, true);
+    const hint = document.getElementById('moodHint');
+    hint.textContent = currentHoldScore >= 99.5 ? 'Release to lock in' : 'Holding…';
+    holdRAF = requestAnimationFrame(tick);
+  };
+  holdRAF = requestAnimationFrame(tick);
+}
+
+function endHold(e) {
+  if (holdStart === null) return;
+  if (holdRAF) { cancelAnimationFrame(holdRAF); holdRAF = null; }
+
+  const final = Math.round(currentHoldScore);
+  holdStart = null;
+  holdPointerId = null;
+
+  const day = getDay(activeDate);
+  day.mood = final;
+  // Mood commit = end of work for the day. Overwrites on update so the LAST mood-set wins.
+  day.workEnd = Date.now();
+  save();
+
+  drawFace(final, false);
+  document.getElementById('moodHint').textContent = 'Hold again to update';
+  document.getElementById('moodReset').style.display = 'inline';
+  if (navigator.vibrate) navigator.vibrate(20);
+}
+
+const moodFace = document.getElementById('moodFace');
+// Pointer Events: one path for touch + mouse + pen, no double-firing on iOS.
+moodFace.addEventListener('pointerdown', startHold);
+moodFace.addEventListener('pointerup', endHold);
+moodFace.addEventListener('pointercancel', endHold);
+// Safety net: if pointer release happens off the element, catch it on window.
+window.addEventListener('pointerup', (e) => { if (holdStart !== null) endHold(e); });
+window.addEventListener('pointercancel', (e) => { if (holdStart !== null) endHold(e); });
+// If the user scrolls / something steals focus during a long press
+document.addEventListener('visibilitychange', () => { if (holdStart !== null) endHold(); });
+
+document.getElementById('moodReset').addEventListener('click', () => {
+  const day = getDay(activeDate);
+  day.mood = null;
+  day.workEnd = null;   // mood cleared → end-of-work no longer defined
+  save();
+  renderReflection();
+});
+
+/* Reflection text autosave */
+document.getElementById('reflectionText').addEventListener('input', (e) => {
+  const day = getDay(activeDate);
+  day.reflection = e.target.value;
+  save();
+});
+
+/* ─────────── Toast ─────────── */
+let toastTimer = null;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 1600);
+}
+
+/* ════════════════════════════════════════════════════════════════
+                       HOURS VIEW (work tracking)
+   ════════════════════════════════════════════════════════════════ */
+
+let hrsRange = 'W';                  // 'W' or 'M'
+let hrsAnchor = (() => {             // start of the current window (Monday for W, 1st for M)
+  const d = new Date();
+  d.setHours(0,0,0,0);
+  return d;
+})();
+
+/* Helpers */
+function startOfWeekMon(d) {
+  const x = new Date(d); x.setHours(0,0,0,0);
+  const day = x.getDay();              // 0=Sun ... 6=Sat
+  const diff = (day + 6) % 7;          // distance to Monday
+  x.setDate(x.getDate() - diff);
+  return x;
+}
+function startOfMonth(d) {
+  return new Date(d.getFullYear(), d.getMonth(), 1);
+}
+function addDays(d, n) {
+  const x = new Date(d); x.setDate(x.getDate() + n); return x;
+}
+function fmtShortDate(d) {
+  return `${MONTHS[d.getMonth()].slice(0,3)} ${d.getDate()}`;
+}
+
+/* Get the list of date keys covered by the current window */
+function hrsWindowDates() {
+  const out = [];
+  let start, count;
+  if (hrsRange === 'W') {
+    start = startOfWeekMon(hrsAnchor);
+    count = 7;
+  } else {
+    start = startOfMonth(hrsAnchor);
+    const next = new Date(start.getFullYear(), start.getMonth()+1, 1);
+    count = Math.round((next - start) / (1000*60*60*24));
+  }
+  for (let i = 0; i < count; i++) out.push(addDays(start, i));
+  return out;
+}
+
+/* Tab switching */
+function setTopTab(which) {
+  document.getElementById('tabCal').classList.toggle('active', which === 'cal');
+  document.getElementById('tabHrs').classList.toggle('active', which === 'hrs');
+  document.getElementById('panelCal').style.display = (which === 'cal') ? '' : 'none';
+  document.getElementById('panelHrs').style.display = (which === 'hrs') ? '' : 'none';
+  if (which === 'hrs') renderHours();
+  else renderCalendar();
+}
+document.getElementById('tabCal').addEventListener('click', () => setTopTab('cal'));
+document.getElementById('tabHrs').addEventListener('click', () => setTopTab('hrs'));
+
+function setHrsRange(r) {
+  hrsRange = r;
+  document.getElementById('hrsTabW').classList.toggle('active', r === 'W');
+  document.getElementById('hrsTabM').classList.toggle('active', r === 'M');
+  // Snap anchor to a sensible start
+  if (r === 'W') hrsAnchor = startOfWeekMon(new Date());
+  else hrsAnchor = startOfMonth(new Date());
+  renderHours();
+}
+document.getElementById('hrsTabW').addEventListener('click', () => setHrsRange('W'));
+document.getElementById('hrsTabM').addEventListener('click', () => setHrsRange('M'));
+
+document.getElementById('hrsPrev').addEventListener('click', () => {
+  if (hrsRange === 'W') hrsAnchor = addDays(startOfWeekMon(hrsAnchor), -7);
+  else hrsAnchor = new Date(hrsAnchor.getFullYear(), hrsAnchor.getMonth() - 1, 1);
+  renderHours();
+});
+document.getElementById('hrsNext').addEventListener('click', () => {
+  if (hrsRange === 'W') hrsAnchor = addDays(startOfWeekMon(hrsAnchor), 7);
+  else hrsAnchor = new Date(hrsAnchor.getFullYear(), hrsAnchor.getMonth() + 1, 1);
+  renderHours();
+});
+
+/* Convert a Date stamp on a given day into "hours-since-midnight" (0..24+) */
+function hoursOfDay(timestamp, dayDate) {
+  const t = new Date(timestamp);
+  const dayStart = new Date(dayDate.getFullYear(), dayDate.getMonth(), dayDate.getDate(), 0, 0, 0, 0);
+  return (t - dayStart) / (1000 * 60 * 60);  // can exceed 24 if logged after midnight
+}
+
+/* Render the hours chart */
+function renderHours() {
+  const dates = hrsWindowDates();
+  const startWin = dates[0];
+  const endWin = dates[dates.length - 1];
+
+  // Window label
+  const winLabel = document.getElementById('hrsWindowLabel');
+  if (hrsRange === 'W') {
+    winLabel.textContent = `${fmtShortDate(startWin)} — ${fmtShortDate(endWin)}, ${endWin.getFullYear()}`;
+  } else {
+    winLabel.textContent = `${MONTHS[startWin.getMonth()]} ${startWin.getFullYear()}`;
+  }
+
+  // Gather day data with valid start+end
+  const points = dates.map(d => {
+    const key = ymd(d);
+    const data = store[key];
+    if (!data || !data.workStart || !data.workEnd) {
+      return { date: d, valid: false };
+    }
+    const startH = hoursOfDay(data.workStart, d);
+    const endH = hoursOfDay(data.workEnd, d);
+    // Validity: end must be after start, both within a reasonable bound
+    if (endH <= startH) return { date: d, valid: false };
+    return { date: d, valid: true, startH, endH, durationH: endH - startH };
+  });
+
+  const valid = points.filter(p => p.valid);
+
+  // Summary
+  const summaryRange = document.getElementById('hrsRange');
+  if (hrsRange === 'W') {
+    summaryRange.textContent = `${fmtShortDate(startWin)} – ${fmtShortDate(endWin)}, ${endWin.getFullYear()}`;
+  } else {
+    summaryRange.textContent = `${MONTHS[startWin.getMonth()]} ${startWin.getFullYear()}`;
+  }
+
+  if (valid.length === 0) {
+    document.getElementById('hrsAvgHr').textContent = '—';
+    document.getElementById('hrsAvgMin').textContent = '—';
+    document.getElementById('hrsEmpty').style.display = '';
+    document.getElementById('hrsChart').innerHTML = '';
+    document.getElementById('hrsAxis').innerHTML = '';
+    document.getElementById('hrsXLabels').innerHTML = '';
+    return;
+  }
+  document.getElementById('hrsEmpty').style.display = 'none';
+
+  // Average duration
+  const avgH = valid.reduce((s, p) => s + p.durationH, 0) / valid.length;
+  const avgHr = Math.floor(avgH);
+  const avgMin = Math.round((avgH - avgHr) * 60);
+  document.getElementById('hrsAvgHr').textContent = avgHr;
+  document.getElementById('hrsAvgMin').textContent = String(avgMin).padStart(2, '0');
+
+  // Determine y-axis bounds: tightest range that covers all data, padded, snapped to even hours
+  let lo = Math.min(...valid.map(p => p.startH));
+  let hi = Math.max(...valid.map(p => p.endH));
+  // Pad by 0.75h each side, then snap outward to nearest 2h
+  lo = Math.max(0, Math.floor((lo - 0.75) / 2) * 2);
+  hi = Math.min(28, Math.ceil((hi + 0.75) / 2) * 2);
+  if (hi - lo < 4) hi = lo + 4;     // minimum span 4h to keep the chart from looking weird
+
+  // SVG dimensions (viewBox space — actual size scales to container)
+  const VBW = 360, VBH = 280;
+  const padTop = 8, padBottom = 8;
+  const chartH = VBH - padTop - padBottom;
+  const n = dates.length;
+  // Bar layout: width per day slot, with internal padding
+  const slotW = VBW / n;
+  const barW = hrsRange === 'W' ? Math.min(28, slotW * 0.55) : Math.min(14, slotW * 0.55);
+
+  const yFor = (h) => padTop + ((h - lo) / (hi - lo)) * chartH;
+
+  // Build SVG
+  const svgParts = [];
+
+  // Horizontal grid lines at each axis label
+  const tickHours = [];
+  for (let h = lo; h <= hi; h += 2) tickHours.push(h);
+  tickHours.forEach(h => {
+    const y = yFor(h);
+    svgParts.push(`<line class="hrs-grid-line" x1="0" y1="${y.toFixed(2)}" x2="${VBW}" y2="${y.toFixed(2)}"/>`);
+  });
+
+  // Bars
+  points.forEach((p, i) => {
+    if (!p.valid) return;
+    const cx = i * slotW + slotW / 2;
+    const x = cx - barW / 2;
+    const yTop = yFor(p.startH);
+    const yBot = yFor(p.endH);
+    const h = Math.max(2, yBot - yTop);    // minimum height so the bar is visible
+    svgParts.push(`<rect class="hrs-bar" x="${x.toFixed(2)}" y="${yTop.toFixed(2)}" width="${barW.toFixed(2)}" height="${h.toFixed(2)}" rx="2"/>`);
+  });
+
+  const chart = document.getElementById('hrsChart');
+  chart.innerHTML = svgParts.join('');
+
+  // Y-axis labels: position by percentage to avoid depending on rendered pixel height
+  const axis = document.getElementById('hrsAxis');
+  axis.innerHTML = tickHours.map(h => {
+    const pctFromTop = ((yFor(h)) / VBH) * 100;
+    const hh = ((Math.round(h) % 24) + 24) % 24;
+    const txt = `${String(hh).padStart(2,'0')}:00`;
+    return `<div class="hrs-axis-label" style="top:${pctFromTop.toFixed(2)}%">${txt}</div>`;
+  }).join('');
+
+  // X-axis weekday labels
+  const xLabels = document.getElementById('hrsXLabels');
+  xLabels.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+  const WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  if (hrsRange === 'W') {
+    xLabels.innerHTML = dates.map(d => `<span>${WD[d.getDay()]}</span>`).join('');
+  } else {
+    // Month: only show date numbers every few days to avoid clutter
+    xLabels.innerHTML = dates.map((d, i) => {
+      const day = d.getDate();
+      const show = (day === 1 || day % 5 === 0 || i === dates.length - 1);
+      return `<span>${show ? day : ''}</span>`;
+    }).join('');
+  }
+}
+
+/* ─────────── Boot ─────────── */
+renderCalendar();
+
+/* Single-file build: no service worker registered. */
+</script>
+</body>
+</html>
